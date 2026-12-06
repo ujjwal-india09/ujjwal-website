@@ -1,1 +1,123 @@
 
+/* UJJWAL - Professional Blue & White Design */
+
+:root {
+  --blue: #155eef;
+  --dark: #14213d;
+  --light: #f4f7ff;
+  --white: #ffffff;
+  --text: #344054;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--white);
+  color: var(--text);
+  line-height: 1.7;
+}
+
+header, nav {
+  background: var(--white);
+  padding: 18px 7%;
+  box-shadow: 0 2px 15px rgba(0,0,0,0.07);
+}
+
+h1, h2, h3 {
+  color: var(--dark);
+  line-height: 1.3;
+}
+
+h1 {
+  font-size: clamp(32px, 5vw, 58px);
+}
+
+h2 {
+  font-size: 32px;
+  margin-bottom: 18px;
+}
+
+p {
+  margin-bottom: 14px;
+}
+
+a {
+  color: var(--blue);
+  text-decoration: none;
+}
+
+button {
+  background: var(--blue);
+  color: white;
+  border: none;
+  padding: 13px 24px;
+  border-radius: 9px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background: #104ac5;
+}
+
+input, select {
+  padding: 14px;
+  border: 1px solid #d0d5dd;
+  border-radius: 9px;
+  font-size: 15px;
+  max-width: 100%;
+}
+
+section {
+  padding: 65px 7%;
+}
+
+.hero {
+  background: linear-gradient(135deg, #eaf1ff, #ffffff);
+  padding: 90px 7%;
+}
+
+.card, article {
+  background: white;
+  border: 1px solid #e5eaf3;
+  border-radius: 15px;
+  padding: 24px;
+  box-shadow: 0 5px 20px rgba(20,33,61,0.06);
+  margin: 12px 0;
+}
+
+.card:hover, article:hover {
+  transform: translateY(-3px);
+  transition: 0.2s;
+}
+
+footer {
+  background: var(--dark);
+  color: white;
+  padding: 30px 7%;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  section {
+    padding: 42px 5%;
+  }
+
+  .hero {
+    padding: 55px 5%;
+  }
+
+  h2 {
+    font-size: 26px;
+  }
+}
+
